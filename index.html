@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ASIG - American Select Insurance Group</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="font-sans text-gray-800">
+
+  <!-- Header -->
+  <header class="bg-white shadow">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center">
+      <img src="logo-full.png" alt="American Select Insurance Group" class="h-12 w-auto">
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative bg-cover bg-center text-center text-white" style="background-image: url('hero-bg.jpg');">
+    <div class="bg-black bg-opacity-50">
+      <div class="max-w-3xl mx-auto py-24 px-6">
+        <h1 class="text-4xl font-bold mb-4">Let ASIG do the hard work. You just get covered.</h1>
+        <p class="text-lg mb-6">Health plans tailored to your needs with help from real people you can trust.</p>
+        <a href="#quote" class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg text-lg font-semibold">Get My Free Quote</a>
+        <p class="mt-4 text-sm">ASIG helps people like you get the health plans they actually need.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose ASIG -->
+  <section class="py-16 bg-white text-center">
+    <h2 class="text-2xl font-bold mb-10">Why Choose ASIG?</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto px-6">
+      <div class="p-6 border rounded-lg shadow-sm">
+        <div class="text-3xl mb-4">👩‍💼</div>
+        <h3 class="font-semibold text-lg">Licensed Experts</h3>
+        <p class="text-sm mt-2">Get guidance from licensed agents who actually listen.</p>
+      </div>
+      <div class="p-6 border rounded-lg shadow-sm">
+        <div class="text-3xl mb-4">📋</div>
+        <h3 class="font-semibold text-lg">Tailored Plans</h3>
+        <p class="text-sm mt-2">We connect you with coverage that fits your life.</p>
+      </div>
+      <div class="p-6 border rounded-lg shadow-sm">
+        <div class="text-3xl mb-4">⚡</div>
+        <h3 class="font-semibold text-lg">Fast & Easy</h3>
+        <p class="text-sm mt-2">Quotes in minutes — not hours or days.</p>
+      </div>
+      <div class="p-6 border rounded-lg shadow-sm">
+        <div class="text-3xl mb-4">💬</div>
+        <h3 class="font-semibold text-lg">Clear Answers</h3>
+        <p class="text-sm mt-2">We make insurance less confusing — seriously.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section class="relative bg-cover bg-center text-white" style="background-image: url('howitworks-bg.jpg');">
+    <div class="bg-blue-900 bg-opacity-70">
+      <div class="max-w-6xl mx-auto py-20 px-6 grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+        <!-- Steps -->
+        <div>
+          <h2 class="text-2xl font-bold mb-6">How It Works</h2>
+          <ol class="space-y-6">
+            <li><span class="font-bold">1. Answer a few questions</span><br> Tell us about yourself and what you need</li>
+            <li><span class="font-bold">2. See your options</span><br> Compare health plans and find your match</li>
+            <li><span class="font-bold">3. Get covered</span><br> Apply online and start your coverage</li>
+          </ol>
+        </div>
+        <!-- Form -->
+        <div id="quote" class="bg-white text-gray-800 rounded-lg shadow-lg p-8">
+          <h3 class="text-xl font-semibold mb-4">Get Your Free Quote</h3>
+          <form action="#" method="POST" class="space-y-4">
+            <input type="text" name="name" placeholder="Full Name" class="w-full border rounded px-4 py-2">
+            <input type="tel" name="phone" placeholder="Phone" class="w-full border rounded px-4 py-2">
+            <input type="email" name="email" placeholder="Email" class="w-full border rounded px-4 py-2">
+            <select name="income" class="w-full border rounded px-4 py-2">
+              <option value="">Estimated Income</option>
+              <option value="35-50k">$35,000 - $50,000</option>
+              <option value="50-75k">$50,000 - $75,000</option>
+              <option value="75-100k">$75,000 - $100,000</option>
+              <option value="100k+">$100,000+</option>
+            </select>
+            <button type="submit" class="w-full bg-red-600 hover:bg-red-700 text-white py-3 rounded font-semibold">View Plans</button>
+          </form>
+          <p class="text-xs text-gray-600 mt-4">
+            By submitting this form, I agree to be contacted by a licensed representative at the phone number and email provided, including via automated calls, texts, or pre-recorded messages. This consent is not a condition of purchase. Message and data rates may apply.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Supporting Image Near Form -->
+  <section class="py-16 bg-gray-50">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 items-center px-6">
+      <img src="form-bg.jpg" alt="Diverse group smiling" class="rounded-lg shadow-lg">
+      <div>
+        <h2 class="text-2xl font-bold mb-4">Why People Trust ASIG</h2>
+        <p class="mb-4">ASIG helps people like you get the health plans they actually need — without the stress. Our licensed agents work for you, not the carriers.</p>
+        <p>We make health insurance simple, fast, and human.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white py-8">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between">
+      <img src="logo-full.png" alt="ASIG" class="h-10 mb-4 md:mb-0">
+      <p class="text-sm">Ft. Lauderdale, FL</p>
+      <div class="flex space-x-6 text-sm mt-4 md:mt-0">
+        <a href="#" class="hover:underline">Privacy Policy</a>
+        <a href="#" class="hover:underline">Terms of Use</a>
+        <a href="#" class="hover:underline">Disclaimer</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
